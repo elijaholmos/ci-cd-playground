@@ -187,14 +187,14 @@ importers:
     dependencies:
       '@prisma/client':
         specifier: 7.10.1
-        version: 7.10.1(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        version: 7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
     devDependencies:
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       prisma:
         specifier: 7.10.1
-        version: 7.10.1(@types/node@26.6.11)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 7.10.1(@types/node@26.6.12)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
 packages:
 
@@ -385,8 +385,8 @@ packages:
   '@types/lodash@4.17.28':
     resolution: {integrity: sha512-2iP9dTMtHQOGZq086o7CyIVz5h3hCS7xqG1dZg3hfbxqcB5/ZaFD+vOp9ebR8YlbCQr84OQjBiv/qgITjHSrYA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
@@ -772,11 +772,11 @@ snapshots:
 
   '@prisma/client-runtime-utils@7.10.1': {}
 
-  '@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@prisma/client@7.10.1(prisma@7.10.1(@types/node@26.6.12)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@prisma/client-runtime-utils': 7.10.1
     optionalDependencies:
-      prisma: 7.10.1(@types/node@26.6.11)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      prisma: 7.10.1(@types/node@26.6.12)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   '@prisma/config@7.10.1':
     dependencies:
@@ -952,7 +952,7 @@ snapshots:
 
   '@types/lodash@4.17.28': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -1213,9 +1213,9 @@ snapshots:
 
   lru.min@1.1.5: {}
 
-  mysql2@3.24.4(@types/node@26.6.11):
+  mysql2@3.24.4(@types/node@26.6.12):
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       aws-ssl-profiles: 1.1.2
       generate-function: 2.3.1
       iconv-lite: 0.7.3
@@ -1244,13 +1244,13 @@ snapshots:
 
   postgres@3.4.7: {}
 
-  prisma@7.10.1(@types/node@26.6.11)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  prisma@7.10.1(@types/node@26.6.12)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@prisma/config': 7.10.1
       '@prisma/dev': 0.24.17
       '@prisma/engines': 7.10.1
       '@prisma/studio-core': 0.33.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      mysql2: 3.24.4(@types/node@26.6.11)
+      mysql2: 3.24.4(@types/node@26.6.12)
       postgres: 3.4.7
     transitivePeerDependencies:
       - '@types/node'
